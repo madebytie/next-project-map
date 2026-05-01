@@ -1,0 +1,50 @@
+{
+  "name": "next-project-map",
+  "version": "1.0.0",
+  "description": "Next.js Project Architecture Visualizer. A CLI tool that transforms abstract codebases into interactive, high-fidelity maps.",
+  "main": "dist/index.js",
+  "bin": {
+    "next-project-map": "bin/cli.js"
+  },
+  "scripts": {
+    "build:ui": "cd ui && npm install && npm run build",
+    "build:cli": "tsc",
+    "build": "npm run build:ui && npm run build:cli",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "nextjs",
+    "architecture",
+    "visualization",
+    "react-flow",
+    "ast",
+    "typescript",
+    "mapping"
+  ],
+  "author": "Tie Allen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/madebytie/next-project-map.git"
+  },
+  "bugs": {
+    "url": "https://github.com/madebytie/next-project-map/issues"
+  },
+  "homepage": "https://madebytie.com/labs/next-project-map",
+  "dependencies": {
+    "ts-morph": "^28.0.0",
+    "open": "^10.1.0",
+    "sirv": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "ui/dist"
+  ]
+}
